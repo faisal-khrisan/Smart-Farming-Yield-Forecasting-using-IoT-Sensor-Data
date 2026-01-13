@@ -9,7 +9,7 @@ This project addresses the lack of data-driven decision-making in modern agricul
 The system moves beyond traditional manual farming by applying four distinct data mining techniques to a dataset of ~500 farm records.
 
 ## 📂 Project Resources
-* **[📄 Read the Full Project Report](docs/Project_Report_Final.pdf)** – Contains the complete methodology, mathematical formulas, and detailed analysis.
+* **[📄 Read the Full Project Report]([docs/Project_Report_Final.pdf](https://github.com/faisal-khrisan/Smart-Farming-Yield-Forecasting-using-IoT-Sensor-Data/blob/main/Project%20Report%20Version%201.pdf))** – Contains the complete methodology, mathematical formulas, and detailed analysis.
 * *Note: The source code is currently being archived and will be uploaded in a future update. This repository currently serves as a technical documentation and analysis archive.*
 
 ## 🛠️ Methodology & Algorithms
