@@ -1,6 +1,10 @@
 # Smart Farming and Yield Forecasting 🌾
 
-**Course:** CCS2313: Data Mining and Analytics  
+**Course:** CCS2313: Data Mining and Analytics 
+
+
+<img width="814" height="850" alt="image" src="https://github.com/user-attachments/assets/a2ce4659-66bf-43d5-8efc-e962e9d3dda9" />
+
 
 
 ## 📄 Project Overview
